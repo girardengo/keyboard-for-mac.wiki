@@ -10,6 +10,6 @@ gcc -Wall -o fix-keyboard fix-keyboard.c -framework ApplicationServices
 
 execute on shell:
  
-sudo fix-keyboard
+sudo ./fix-keyboard
 
 NB. You need superuser privileges to create the event tap.
